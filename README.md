@@ -29,5 +29,5 @@ I’m a data-focused Computer Science graduate with hands-on experience analyzin
 ### 🏢 Experience
 - **Data Analyst Co-op – British Columbia Lottery Corporation (BCLC)**  
 - **Data Analyst – SFU NCAA Women's softball team**
-- **Web Development Consultant – CJFK 90.1fm Radio Station **
+- **Web Development Consultant – CJSF 90.1fm Radio Station**
 
