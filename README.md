@@ -20,11 +20,9 @@ I’m a data-focused Computer Science graduate with hands-on experience analyzin
 - Translating business questions into clear, actionable insights  
 
 ### 🧰 Tech Stack
-- **Languages:** Python, SQL  
-- **Analytics & Data:** Pandas, NumPy, Excel  
-- **Visualization:** Tableau, Qlik Sense  
-- **Databases:** PostgreSQL, MySQL  
-- **Tools:** Git, GitHub, Jupyter Notebook  
+- **Languages:** Python, SQL, R, C++, JavaScript 
+- **Data, BI, and Platforms:** Data, BI, and Platforms: Tableau, Power BI, Excel, Qlik Sense, SSMS, MySQL, Snowflake, Matillion  
+- **Tools:** Git, GitHub, Jupyter Notebook, Jira, Confluence, Microsoft Office, Google Workspace, Figma, n8n 
 
 ### 🏢 Experience
 - **Data Analyst Co-op – British Columbia Lottery Corporation (BCLC)**  
